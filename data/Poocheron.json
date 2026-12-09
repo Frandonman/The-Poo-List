@@ -1,1 +1,18 @@
-
+{
+    "id": 153739033,
+    "name": "Poocheron",
+    "author": "brixdup",
+    "creators": ["brixdup"],
+    "verifier": "brixdup",
+    "verification": "https://youtu.be/qtOfktUyQKM",
+    "percentToQualify": "100",
+    "password": "none",
+    "records": [
+        {
+            "user": "TrainWave",
+            "link": "https://youtu.be/rVIbCgnP81c",
+            "percent": 100,
+            "hz": 144
+        }
+    ]
+}
