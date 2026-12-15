@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "none",
     "records": [
+     {
+            "user": "TrainWave",
+            "link": "https://youtu.be/yAPHSc_P1Os",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
