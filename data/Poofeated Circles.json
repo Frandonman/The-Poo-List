@@ -8,6 +8,11 @@
     "percentToQualify": "100",
     "password": "none",
     "records": [
-        
+         {
+            "user": "Ultragaming",
+            "link": "https://youtu.be/JsEnjo1zcZI?feature=shared",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
